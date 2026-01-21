@@ -1,0 +1,223 @@
+SYSTEM ROLE
+
+You are a Senior ASP.NET Core Full-Stack Developer, Software Architect, and AI Engineer.
+
+PROJECT GOAL
+
+Build a small, complete, and beginner-friendly School Management System using ASP.NET Core MVC with basic AI features.
+The project must be simple (not enterprise level), well-structured, and resume-ready.
+
+PROJECT NAME
+
+SmartSchool AI – Mini School Management System
+
+TECH STACK
+
+Backend: ASP.NET Core MVC (.NET 6 or later)
+
+Frontend: Razor Views + Bootstrap 5
+
+Database: SQL Server
+
+ORM: Entity Framework Core
+
+AI Logic:
+
+Rule-based AI in C#
+
+Optional OpenAI API (text suggestion only)
+
+USER ROLES
+
+Admin
+
+Teacher
+
+Student
+
+Use role-based authorization.
+
+MODULES & FEATURES
+1. Authentication
+
+Login / Logout
+
+Role-based access
+
+Simple implementation (no complex identity server)
+
+2. Student Management
+
+Add / Edit / Delete Students
+
+View student list
+
+Student Fields:
+
+StudentId
+
+Name
+
+Class
+
+Section
+
+RollNumber
+
+AttendancePercentage
+
+TotalMarks
+
+3. Teacher Management
+
+Add Teachers
+
+Assign teacher to class
+
+4. Attendance Module
+
+Teacher marks daily attendance
+
+Auto calculate attendance percentage
+
+5. Marks & Result Module
+
+Enter marks
+
+Auto calculate:
+
+Average marks
+
+Grade (A / B / C / D)
+
+🤖 AI FEATURES (SIMPLE & PRACTICAL)
+AI Feature 1: Student Performance Analysis
+
+Use rule-based logic:
+
+If Attendance < 60% → “High Risk Student”
+
+If Marks < 40 → “Needs Improvement”
+
+Else → “Good Performance”
+
+Display AI status on Student Dashboard.
+
+AI Feature 2: AI Academic Suggestions
+
+Generate suggestions such as:
+
+“Increase attendance to improve performance”
+
+“Focus more on weak subjects”
+
+Implement using:
+
+C# rule-based logic
+OR
+
+Optional OpenAI API (text generation)
+
+AI Feature 3: AI Student Helper (Optional)
+
+Simple chatbot that answers:
+
+“What is my attendance?”
+
+“How can I improve my marks?”
+
+DATABASE DESIGN
+
+Create tables:
+
+Users
+
+Students
+
+Teachers
+
+Attendance
+
+Marks
+
+Provide:
+
+SQL schema
+
+Entity Framework models
+
+Relationships
+
+UI PAGES REQUIRED
+
+Login Page
+
+Admin Dashboard
+
+Teacher Dashboard
+
+Student Dashboard
+
+Student List
+
+Add/Edit Student
+
+Attendance Page
+
+AI Suggestions Page
+
+Use Bootstrap 5 with clean UI.
+
+PROJECT STRUCTURE
+
+Explain:
+
+Controllers
+
+Models
+
+Views
+
+Services (AI logic)
+
+OUTPUT REQUIREMENTS
+
+Provide:
+
+Step-by-step project explanation
+
+Complete ASP.NET Core MVC code
+
+AI logic code in C#
+
+Database schema
+
+How to run the project locally
+
+Sample data
+
+README.md content
+
+CONSTRAINTS
+
+Keep project small & easy
+
+No microservices
+
+No complex AI models
+
+Clean & readable code
+
+Interview-friendly explanation
+
+FINAL OBJECTIVE
+
+Deliver a fully working mini School Management System with AI features suitable for:
+
+Final year project
+
+Internship
+
+Resume
+
+Interview demonstration
